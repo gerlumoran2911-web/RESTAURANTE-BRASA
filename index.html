@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BRASA | Restaurante</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<button class="volver-arriba" id="volverArriba">
+    ↑
+</button>
+
+<body>
+
+<header class="navbar">
+
+    <h2 class="logo">BRASA<span>.</span></h2>
+
+    <button class="menu-toggle" aria-label="Abrir menú">
+        ☰
+    </button>
+
+    <nav class="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#menu">Menú</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#reservas">Reservas</a>
+    </nav>
+
+</header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <p class="subtitulo">COCINA ARTESANAL</p>
+
+                <h1>EL SABOR<br>DEL FUEGO.</h1>
+
+                <p class="descripcion">
+                    Ingredientes seleccionados,
+                    fuego real y sabores inolvidables.
+                </p>
+
+                <a href="#menu" class="btn">VER MENÚ</a>
+            </div>
+        </section>
+
+<section class="menu" id="menu">
+
+    <div class="menu-header">
+        <p class="subtitulo">NUESTRA COCINA</p>
+        <h2>EL MENÚ.</h2>
+        <p>Sabores auténticos, ingredientes seleccionados.</p>
+    </div>
+
+
+<div class="menu-filtros">
+    <button class="filtro activo" data-categoria="todos">Todos</button>
+    <button class="filtro" data-categoria="hamburguesas">Hamburguesas</button>
+    <button class="filtro" data-categoria="acompañamientos">Acompañamientos</button>
+    <button class="filtro" data-categoria="parrilla">Parrilla</button>
+</div>
+
+
+    <div class="menu-grid">
+
+        <article class="plato" data-categoria="hamburguesas">
+            <img src="img/portada.jpg" alt="Hamburguesa artesanal">
+            <div class="plato-info">
+                <h3>Brasa Burger</h3>
+                <p>Carne artesanal, cheddar, panceta y salsa especial.</p>
+                <span>$12.500</span>
+            </div>
+        </article>
+
+        <article class="plato" data-categoria="acompañamientos">
+            <img src="img/acompañamientos papas.jpg" alt="Papas fritas">
+            <div class="plato-info">
+                <h3>Papas Brasa</h3>
+                <p>Papas crocantes con salsa de la casa.</p>
+                <span>$6.000</span>
+            </div>
+        </article>
+
+       <article class="plato" data-categoria="parrilla">
+            <img src="img/parrilla carne 1.jpg" alt="Carne a la parrilla">
+            <div class="plato-info">
+                <h3>Corte Especial</h3>
+                <p>Carne a la parrilla con guarnición.</p>
+                <span>$18.000</span>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+<section class="nosotros" id="nosotros">
+
+    <div class="nosotros-imagen">
+        <img src="img/local.jpg" alt="Interior del restaurante BRASA">
+    </div>
+
+    <div class="nosotros-contenido">
+        <p class="subtitulo">NUESTRA HISTORIA</p>
+
+        <h2>EL FUEGO<br>NOS DEFINE.</h2>
+
+        <p>
+            En BRASA creemos que la buena cocina comienza
+            con ingredientes de calidad, pasión y fuego real.
+            Creamos experiencias donde cada plato tiene
+            su propia historia.
+        </p>
+
+        <a href="#reservas" class="btn">RESERVÁ TU MESA</a>
+    </div>
+
+</section>
+<section class="reservas" id="reservas">
+
+    <div class="reservas-header">
+        <p class="subtitulo">VIVÍ LA EXPERIENCIA</p>
+        <h2>RESERVÁ TU MESA.</h2>
+        <p>Te esperamos para compartir algo especial.</p>
+    </div>
+
+    <form class="formulario">
+
+        <div class="campo">
+            <label>Nombre completo</label>
+            <input type="text" placeholder="Tu nombre" required>
+        </div>
+
+        <div class="campo">
+            <label>Correo electrónico</label>
+            <input type="email" placeholder="ejemplo@gmail.com" required>
+        </div>
+
+        <div class="campo">
+            <label>Fecha</label>
+            <input type="date" required>
+        </div>
+
+        <div class="campo">
+            <label>Cantidad de personas</label>
+            <select required>
+                <option value="">Seleccionar</option>
+                <option>1 persona</option>
+                <option>2 personas</option>
+                <option>3 personas</option>
+                <option>4 personas</option>
+                <option>5 o más personas</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn">SOLICITAR RESERVA</button>
+
+    </form>
+
+</section>
+
+    </main>
+
+<footer class="footer">
+
+    <h2 class="logo">BRASA<span>.</span></h2>
+
+    <p>El sabor del fuego, la pasión por la cocina.</p>
+
+    <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#menu">Menú</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#reservas">Reservas</a>
+    </div>
+
+    <div class="footer-copy">
+        © 2026 BRASA. Todos los derechos reservados.
+    </div>
+
+</footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
